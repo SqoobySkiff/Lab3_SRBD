@@ -1,0 +1,15 @@
+backend/**/bin/
+backend/**/obj/
+*.user
+*.suo
+.vs/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+.env
+.env.local
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
